@@ -201,6 +201,22 @@ Purpose:
 - Detect imbalance
 - Identify outliers
 
+### 📉 Histogram
+
+![Histogram](images/histogram.png)
+
+---
+
+### 📊 KDE Plot
+
+![KDE Plot](images/kde_plot.png)
+
+---
+
+### 📦 Box Plot
+
+![Box Plot](images/box_plot.png)
+
 ---
 
 ## Bivariate Analysis
@@ -220,6 +236,10 @@ Visualizations:
 - Grouped Bar Charts
 - Comparative Plots
 
+### 📊 Stacked Bar Plot
+
+![Stacked Bar Plot](images/stacked_bar_plot.png)
+
 ---
 
 ## Multivariate Analysis
@@ -230,6 +250,16 @@ Performed using:
 - Pair Plots
 
 to understand relationships among engineered KPIs.
+
+### 🔥 Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+---
+
+### 📈 Pair Plot
+
+![Pair Plot](images/pair_plot.png)
 
 ---
 
@@ -245,7 +275,6 @@ The project also includes:
 for deeper pattern analysis.
 
 ---
-
 # 🔍 Key Insights
 
 Some important findings include:
@@ -279,10 +308,18 @@ Based on the analysis, organizations should:
 ```
 Employee-Wellness-EDA
 │
-├── EDA_Project.ipynb
+├── images/
+│   ├── correlation_heatmap.png
+│   ├── pair_plot.png
+│   ├── kde_plot.png
+│   ├── histogram.png
+│   ├── box_plot.png
+│   └── stacked_bar_plot.png
+│
+├── Employee_Wellness_Analysis.ipynb
 ├── employee_wellness_dataset.csv
-├── README.md
 ├── requirements.txt
+├── README.md
 └── .gitignore
 ```
 
@@ -293,7 +330,7 @@ Employee-Wellness-EDA
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Employee-Wellness-EDA.git
+git clone https://github.com/VedantKahol/Employee-Wellness-EDA.git
 ```
 
 Move into the project folder:
@@ -302,7 +339,7 @@ Move into the project folder:
 cd Employee-Wellness-EDA
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -317,7 +354,7 @@ jupyter notebook
 Open:
 
 ```
-EDA_Project.ipynb
+Employee_Wellness_Analysis.ipynb
 ```
 
 Run all cells sequentially.
@@ -333,15 +370,15 @@ Run all cells sequentially.
 
 ---
 
-# 🚀 Future Improvements
+# 🔮 Future Improvements
 
 Potential enhancements include:
 
-- Predictive Machine Learning models for treatment prediction
-- Interactive dashboards using Power BI or Tableau
-- Employee risk segmentation
-- Time-series analysis
-- Explainable AI (SHAP/LIME) for prediction interpretation
+- Build an interactive dashboard using Streamlit
+- Apply Machine Learning models for treatment prediction
+- Perform advanced feature engineering
+- Deploy the project as an interactive web application
+- Integrate real-time data sources for continuous analysis
 
 ---
 
@@ -352,6 +389,12 @@ Potential enhancements include:
 B.Tech Electronics & Communication Engineering  
 Jaypee Institute of Information Technology (JIIT), Noida
 
+**GitHub:** https://github.com/VedantKahol
+
 ---
 
 # ⭐ If you found this project useful, consider giving it a star!
+
+If you found this repository helpful or learned something from it, please consider ⭐ starring the repository. It helps support the project and makes it easier for others to discover it.
+
+Thank you for visiting!
